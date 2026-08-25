@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RP ┃ Małopolska ┃ EH - Twój serwer </title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="container">
+        <div class="logo-section">
+            <img src="images/logo.png" alt="OREMC Logo" class="main-logo">
+            <div class="separator"></div>
+        </div>
+
+        <nav class="nav-links">
+            <ul>
+                <li><a href="/" class="nav-item active">STRONA GŁÓWNA</a></li>
+                <li><a href="https://discord.com/invite/JxBEAEkME3" class="nav-item">DISCORD</a></li>
+                <li><a href="https://vishop.pl/shop/28361/server/26900" class="nav-item">SKLEP</a></li>
+                <li><a href="/regulamin" class="nav-item">REGULAMIN</a></li>
+            </ul>
+        </nav>
+
+        <div class="nav-right">
+            <div class="status-box">
+                <div class="pulse-ring"></div>
+                <span class="online-count"><strong id="player-count">...</strong> ONLINE</span>
+            </div>
+        </div>
+    </div>
+</header>
+
+<section class="hero-center">
+    <div class="content-wrapper">
+        <div class="news-badge">
+            <span>NOWA EDYCJA JUŻ JEST!</span>
+        </div>
+        <h1 class="main-title-large">RP ┃ Małopolska ┃ EH</h1>
+        <p class="sub-description">
+            RP ┃ Małopolska ┃ EH , Zapraszamy całą Administracją do odgrywania roleplay.
+        </p>
+
+        <div class="discord-container">
+            <a href="https://discord.gg/xDFB6KAFeB" class="btn-discord-long">
+                <div class="discord-text">
+                    <span class="top-txt">DOŁĄCZ DO NAS</span>
+                    <span class="bot-txt">DISCORD</span>
+                </div>
+                <img src="images/discord_ludek.png" alt="Discord Character" class="discord-avatar">
+            </a>
+        </div>
+    </div>
+</section>
+
+<style>
+    .staff-section {
+        padding: 80px 0;
+        background-color: #ffffff;
+    }
+
+    .staff-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+
+    .section-header {
+        text-align: center;
+        margin-bottom: 50px;
+        font-size: 2.2rem;
+        font-weight: 900;
+        color: #111;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+        width: 100%; 
+    }
+
+    .section-header i:first-child {
+        color: #ff9800;
+    }
+
+    .staff-grid {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center; 
+        gap: 25px;
+        width: 100%;
+    }
+
+    .staff-card {
+        background: #fff;
+        padding: 20px 30px;
+        border-radius: 20px;
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        border: 1px solid #eee;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+        transition: all 0.3s ease;
+        flex: 0 1 280px; 
+    }
+
+    .staff-card:hover {
+        transform: translateY(-8px);
+        border-color: #ff9800;
+        box-shadow: 0 10px 25px rgba(255, 152, 0, 0.1);
+    }
+
+    .staff-avatar {
+        width: 58px;
+        height: 58px;
+        border-radius: 12px;
+        background: #f0f0f0;
+        image-rendering: pixelated;
+        border: 2px solid #f9f9f9;
+    }
+
+    .staff-info {
+        text-align: left;
+    }
+
+    .staff-info .name {
+        display: block;
+        font-weight: 900;
+        font-size: 1.1rem;
+        color: #111;
+        letter-spacing: -0.5px;
+    }
+
+    .staff-info .role {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 0.8rem;
+        color: #ff9800;
+        font-weight: 800;
+        text-transform: uppercase;
+        margin-top: 3px;
+    }
+</style>
+
+<section class="staff-section">
+    <div class="staff-container">
+        
+        <div class="section-header">
+            <i class="fas fa-users"></i> 
+            <span>Właściciele</span> 
+            <i class="fas fa-chevron-down" style="font-size: 1.2rem; opacity: 0.2;"></i>
+        </div>
+
+        <div class="staff-grid">
+            <div class="staff-card">
+                <img src="https://minotar.net/helm/kvrmel/64.png" alt="kvrmel" class="staff-avatar">
+                <div class="staff-info">
+                    <span class="name">✿Maverick✿</span>
+                    <span class="role"><i class="fas fa-star"></i> CEO</span>
+                </div>
+            </div>
+
+            <div class="staff-card">
+                <img src="https://minotar.net/helm/Vayloo_/64.png" alt="Vayloo_" class="staff-avatar">
+                <div class="staff-info">
+                    <span class="name">Plortox</span>
+                    <span class="role"><i class="fas fa-star"></i> CEO</span>
+                </div>
+            </div>
+		</div>
+			
+</section>
+<style>
+    .main-footer {
+        background-color: #f4f7f6;
+        padding: 60px 0 30px 0;
+        font-family: 'Montserrat', sans-serif;
+        color: #666;
+        border-top: 1px solid #e0e0e0;
+    }
+
+    .footer-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 30px;
+        margin-bottom: 40px;
+    }
+
+    .footer-brand {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .footer-logo {
+        height: 60px;
+        filter: drop-shadow(0 4px 8px rgba(0,0,0,0.1));
+    }
+
+    .footer-status {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.9rem;
+        font-weight: 600;
+    }
+
+    .status-dot {
+        width: 10px;
+        height: 10px;
+        background-color: #95a5a6; 
+        border-radius: 50%;
+        transition: background-color 0.3s, box-shadow 0.3s;
+    }
+
+    .status-dot.online {
+        background-color: #2ecc71;
+        box-shadow: 0 0 8px #2ecc71;
+    }
+
+    .footer-socials {
+        display: flex;
+        gap: 20px;
+        font-size: 1.8rem;
+    }
+
+    .footer-socials a {
+        color: #5865F2; 
+        transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .footer-socials a:hover {
+        transform: scale(1.1);
+        opacity: 0.8;
+    }
+
+    .footer-bottom {
+        border-top: 1px solid #eee;
+        padding-top: 30px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 0.75rem;
+    }
+
+    .footer-credits a {
+        color: #ff9800;
+        text-decoration: none;
+        font-weight: 700;
+    }
+
+    @media (max-width: 768px) {
+        .footer-top { flex-direction: column; text-align: center; }
+        .footer-bottom { flex-direction: column; gap: 15px; text-align: center; }
+    }
+</style>
+
+<footer class="main-footer">
+    <div class="container">
+
+
+        <div class="footer-bottom">
+            <div class="mojang-info">
+                <p>Serwer <b> RP ┃ Małopolska ┃ EH</b> nie jest w żaden sposób powiązany z grą Roblox </p>
+                <p>© 2026 Wszelkie prawa zastrzeżone. / Website Created by ✿Maverick✿</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script>
+    function updatePlayerCount() {
+        const ip = '5unckdr6';
+        fetch(`https://api.mcsrvstat.us/2/${ip}`)
+            .then(response => response.json())
+            .then(data => {
+                const countElement = document.getElementById('footer-player-count');
+                const dot = document.getElementById('status-dot');
+                
+                if (data.status === "success" && data.online) {
+                    countElement.innerText = data.players.now;
+                    dot.classList.add('online');
+                } else {
+                    countElement.innerText = "0";
+                    dot.classList.remove('online');
+                }
+            })
+            .catch(() => {
+                document.getElementById('footer-player-count').innerText = "Błąd";
+            });
+    }
+
+    updatePlayerCount();
+    setInterval(updatePlayerCount, 60000);
+</script>
+<script src="js/script.js"></script>
+</body>
+</html>
